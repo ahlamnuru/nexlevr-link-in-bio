@@ -22,7 +22,7 @@ const links = [
   {
     label: "GitHub",
     sub: "My code",
-    href: "https://github.com/ahlamnuru4@gmail.com",
+    href: "https://github.com/ahlamnuru",
   },
 ];
 
